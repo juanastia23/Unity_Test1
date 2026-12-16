@@ -1,0 +1,545 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.9f1 (f7258d6eebbe) revision 16197005'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Enterprise' Language: 'en' Physical Memory: 49021 MB
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-JuanDavidAstiasuainz" at "2026-11-12T15:14:02.050453Z"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-12T15:14:02Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.9f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+60157
+-licensingIpc
+LicenseClient-JuanDavidAstiasuainz
+-force-d3d12
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1
+C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [3224]  Target information:
+
+Player connection [3224]  * "[IP] 10.40.0.182 [Port] 0 [Flags] 2 [Guid] 2479771161 [EditorId] 2479771161 [Version] 1048832 [Id] WindowsEditor(7,N-P2-03-03) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3224]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2479771161 [EditorId] 2479771161 [Version] 1048832 [Id] WindowsEditor(7,N-P2-03-03) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3224] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3224] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 13.86 ms, found 4 plugins.
+Initialize engine version: 6000.4.9f1 (f7258d6eebbe)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 5060 (ID=0x2d05)
+    Vendor:          NVIDIA
+    VRAM:            7896 MB
+    App VRAM Budget: 7128 MB
+    Driver:          32.0.16.1047
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56172
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-JuanDavidAstiasuainz"
+[Licensing::IpcConnector] LicenseClient-JuanDavidAstiasuainz channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-JuanDavidAstiasuainz-6000.4.9" at "2026-11-12T15:14:03.496282Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 5316, path: "C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              84d1c7213ad94820a86d105573b013c2
+  Correlation Id:          c3da0db73d94c48a86349df1ee2fc822
+  External correlation Id: 5241326871724039986
+  Machine Id:              Eerw+oNlaWgqceT66dDQ0Kqv5uQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-JuanDavidAstiasuainz-6000.4.9" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-JuanDavidAstiasuainz-6000.4.9-notifications" at "2026-11-12T15:14:03.5088171Z"
+[Licensing::Module] Licensing Background thread has ended after 1.46s
+[Licensing::Module] Licensing is initialized (took 0.09s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 1375651209375-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.105508 seconds.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.461 seconds
+Domain Reload Profiling: 1186ms
+	BeginReloadAssembly (171ms)
+	RebuildCommonClasses (46ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (222ms)
+	LoadAllAssembliesAndSetupDomain (269ms)
+		LoadAssemblies (168ms)
+		AnalyzeDomain (258ms)
+			TypeCache.Refresh (256ms)
+				TypeCache.ScanAssembly (241ms)
+	FinalizeReload (462ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (106ms)
+			BeforeProcessingInitializeOnLoad (89ms)
+			ProcessInitializeOnLoadAttributes (121ms)
+			ProcessInitializeOnLoadMethodAttributes (65ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.OpenImageIO.Editor.Tests.dll at Library/ScriptAssemblies/Unity.OpenImageIO.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Tutorials.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Tutorials.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Tutorials.Core.Tests.dll at Library/ScriptAssemblies/Unity.Tutorials.Core.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.02 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.779 seconds
+Domain Reload Profiling: 1675ms
+	BeginReloadAssembly (215ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (45ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (530ms)
+		LoadAssemblies (400ms)
+		AnalyzeDomain (245ms)
+			TypeCache.Refresh (156ms)
+				TypeCache.ScanAssembly (140ms)
+			BuildScriptInfoCaches (74ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (780ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (24ms)
+			BeforeProcessingInitializeOnLoad (158ms)
+			ProcessInitializeOnLoadAttributes (226ms)
+			ProcessInitializeOnLoadMethodAttributes (99ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 3.71 ms, found 4 plugins.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5820 unused Assets / (6.6 MB). Loaded Objects now: 6723.
+Memory consumption went from 181.4 MB to 174.8 MB.
+Total: 11.605800 ms (FindLiveObjects: 0.681900 ms CreateObjectMapping: 0.630200 ms MarkObjects: 6.876700 ms  DeleteObjects: 3.414400 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 9798.776363 seconds.
+  path: Assets/Settings
+  importAddress: Guid(0735c275001a2c84dafdb30deced5d8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Settings using Guid(0735c275001a2c84dafdb30deced5d8d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fba67c03b0a55f660e22e552655bf279') in 0.0078756 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fb1a6157fabaa1790c7414095b44fbf DependenciesID=a0d149ab030c396ccb1698ec5d0da493 StaticDependenciesID=f56922cc63b8fcaa9949e9006e60d7d5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.350953 seconds.
+  path: Assets/Shaders/12_11_2026
+  importAddress: Guid(b015234672e6cb34d9c0f2b65c45dd5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shaders/12_11_2026 using Guid(b015234672e6cb34d9c0f2b65c45dd5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'dc7083d170ada121188fcaa6954903bc') in 0.0012162 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5404003ea1f2b3f44cb80ce04df2d90c DependenciesID=17b88657780a01a56e8b9c42c9133609 StaticDependenciesID=533ef38ba8ca201ceba68da7a653fbd3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.874315 seconds.
+  path: Assets/Shaders/12_11_2026
+  importAddress: Guid(b015234672e6cb34d9c0f2b65c45dd5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shaders/12_11_2026 using Guid(b015234672e6cb34d9c0f2b65c45dd5f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '00caf5d8d5c5b8b75c3c356746a53557') in 0.0566389 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4f0f147141f6d1aaaa1519733e47de1 DependenciesID=57bae137582dc3fcea8ad59738c63594 StaticDependenciesID=e0e2b7ee14eb9d71f9ed95d1002d022a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 47.709670 seconds.
+  path: Assets/Shaders/12_11_2026/MyDecalShaderGRaph.shadergraph
+  importAddress: Guid(e958d59526991e7488228010689f3b11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shaders/12_11_2026/MyDecalShaderGRaph.shadergraph using Guid(e958d59526991e7488228010689f3b11) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '139e99f17bd715b00f21daf2b203485c') in 1.9920826 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99a158fb4b56ae394aea49b601b5d20f DependenciesID=12d1b3dd3c51a75747001a5252da8be3 StaticDependenciesID=2556dad420b8b77b1323acffdae11505 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.594454 seconds.
+  path: Assets/Shaders/12_11_2026/MyDecalShaderGraph.shadergraph
+  importAddress: Guid(e958d59526991e7488228010689f3b11) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shaders/12_11_2026/MyDecalShaderGraph.shadergraph using Guid(e958d59526991e7488228010689f3b11) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5a11f76991003edb01f3611a68f8b175') in 0.6238199 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7dc73e15478491492dd73f52681ef8e DependenciesID=f9be8ba85ef559fdcc3f231857195244 StaticDependenciesID=19c940cf9e93f008c0cbf327d66b3b13 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.490332 seconds.
+  path: Assets/Shaders/12_11_2026/MyDecalShaderGraph.shadergraph
+  importAddress: Guid(e958d59526991e7488228010689f3b11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Shaders/12_11_2026/MyDecalShaderGraph.shadergraph using Guid(e958d59526991e7488228010689f3b11) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'aeeea2529bef0cbe57d51535458d10d5') in 0.0727302 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0de5cd6a71585c65713a7b177b535b89 DependenciesID=7849c69c4ef43efdb43b5e5dc436d574 StaticDependenciesID=b784a7560590dc7187ab405e19a1c1eb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 32.507081 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Meshes/LilyPadCluster_Mesh.fbx
+  importAddress: Guid(151e33adc3eeb184eac4d7d09366ea75) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Meshes/LilyPadCluster_Mesh.fbx using Guid(151e33adc3eeb184eac4d7d09366ea75) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '02b67115c6ae381510f5e35faf65005c') in 0.2477707 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=11e2bd92b806c2bc06de62849f79b31d DependenciesID=af9e6a01acc541ca38abfe94f1d037d7 StaticDependenciesID=d8ab12d7c0beaa084734fb7bd84a4e68 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Meshes/LilyPadSmall_Mesh.fbx
+  importAddress: Guid(ef2bfb71a723bdf478264e5a38fe7cb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Meshes/LilyPadSmall_Mesh.fbx using Guid(ef2bfb71a723bdf478264e5a38fe7cb1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '562e488ed0d23b944eaafa70b08dd5ad') in 0.0687545 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2516ea2455aca228f147666c30a0a2f DependenciesID=88985464789cb7e7a1805fb3c13b7b2b StaticDependenciesID=227e2f18e9ba7bc9e779cad874d2b015 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Cockpit/Art/Environment/Meshes/Asteroid_Mesh.fbx
+  importAddress: Guid(135939e66b6ac4491af21cf619aa02d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Environment/Meshes/Asteroid_Mesh.fbx using Guid(135939e66b6ac4491af21cf619aa02d1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '21263ae90e02ee98206ba04623739c17') in 0.6619191 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c29a0e07266b4667dbd87ce164d84ece DependenciesID=cec3d1fc0d628e6904e20048b9878482 StaticDependenciesID=00cb364d9fe3ea4e5380b3bc9baeba7e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 36
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Meshes/WisteriaVineWall_Mesh.fbx
+  importAddress: Guid(a526f2c720a51a044a6a62d813683a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Meshes/WisteriaVineWall_Mesh.fbx using Guid(a526f2c720a51a044a6a62d813683a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7aa05212dbf9a8b755630b10d882d2d5') in 0.0645296 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3301f34612289b377a0411c74bb2c8f DependenciesID=e7b02b1a2ab591c608763e8d8aa1622d StaticDependenciesID=7526a95cf78adca06e9f0c2ffa96030f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000059 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/BambooTube_01_Mesh.fbx
+  importAddress: Guid(674946fb4a0e2d240b1be9d10330c993) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/BambooTube_01_Mesh.fbx using Guid(674946fb4a0e2d240b1be9d10330c993) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '862cf48a2fb1a39987296c37760594e8') in 0.0610118 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bcfd0aedfef44d9708f0dcf3dafeee61 DependenciesID=831cb2fac5018013dd0e4296f19caeb3 StaticDependenciesID=4af7c1708e283908101271a6ef2b5b9a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Meshes/HollyShrub_Mesh.fbx
+  importAddress: Guid(5b9122d4363dd6649b72aa7521f6f79c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Meshes/HollyShrub_Mesh.fbx using Guid(5b9122d4363dd6649b72aa7521f6f79c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e4754d0f1355e0501d964e145f6ade6f') in 0.0717335 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f9d3593750554ecaaea0a55476f540f DependenciesID=2a1a8d62d875d9c29e37906b41935ce1 StaticDependenciesID=3ba683ebe7c1c6cb6d0a8da60720a772 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_20x100_01_Mesh.fbx
+  importAddress: Guid(bcf320292eaa90647a4280cc2c1181f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_20x100_01_Mesh.fbx using Guid(bcf320292eaa90647a4280cc2c1181f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6eac1f5bd9446751b8cb3646ede54221') in 0.0467418 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b5c8602d22021ddd603a9d0bb3ab5c72 DependenciesID=64f409a5a8cb8b09cc6df592b4d1e493 StaticDependenciesID=6ebd02e7b7ec843f509b46ac3f04646c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Scenes/Cockpit/Art/Props/Meshes/Cockpit_Mesh.fbx
+  importAddress: Guid(0a99cc37f4e98cc4cbb50343fb90db7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Props/Meshes/Cockpit_Mesh.fbx using Guid(0a99cc37f4e98cc4cbb50343fb90db7b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a40203443d315567723e508e6f68e0d8') in 2.6501905 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2a8afe47b7872298783e7fed9c08371 DependenciesID=9ba4fea9bb298c41465f41ba6ec0c462 StaticDependenciesID=cfeba05281ca7676f16d6207c4a1ab7a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 145
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/Cupboard_200x50x100_01_Mesh.fbx
+  importAddress: Guid(cc4f08f4deda5c14fbc4809ed2d1c788) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/Cupboard_200x50x100_01_Mesh.fbx using Guid(cc4f08f4deda5c14fbc4809ed2d1c788) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2e13ce1da23aaee90e5b859402d956a2') in 0.1082438 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6742159f3fb258c893e98ca68b3a35e3 DependenciesID=5fbf2cfa596236406cd1436de8288af1 StaticDependenciesID=e16cee9aa3d436ab266e786bae1bb353 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 32
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Scenes/Terminal/Art/Props/Meshes/ControlPanel_01_Mesh.fbx
+  importAddress: Guid(848c2ae683931c04ba315c36f3418697) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Props/Meshes/ControlPanel_01_Mesh.fbx using Guid(848c2ae683931c04ba315c36f3418697) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4c0f21fd8447f92dbde638f857679233') in 0.0176222 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3a0f980a8fc359cc9957d772fec6653 DependenciesID=44c5257211394fe26e14abbd3d14c943 StaticDependenciesID=a283fd1906a7096eb775b71601873746 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Garden/Art/Props/Meshes/DecorativeTeapot_01_Mesh.fbx
+  importAddress: Guid(7375766c708b88a4aa21344d05a7a5af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Props/Meshes/DecorativeTeapot_01_Mesh.fbx using Guid(7375766c708b88a4aa21344d05a7a5af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '82d13d3acbf943516e86ec56254be36c') in 0.0678689 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ae086fba5e3d9a4156e15e7a3a91163 DependenciesID=d61944efee8b0e453e9a598356ff1656 StaticDependenciesID=ad7fa2ac8eb7cfb7179188709f308c6d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/DoorGlass_100x200_01_Mesh.fbx
+  importAddress: Guid(a89031a6c48d91d45ad840ecd3c536fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/DoorGlass_100x200_01_Mesh.fbx using Guid(a89031a6c48d91d45ad840ecd3c536fc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '63e3b172f44ca1a17fb636fdc33b63fc') in 1.5457393 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bee7b3f881bfd53fc92c74d618fbb81 DependenciesID=dfd302bf184ccdd92aeed9603c3e61a4 StaticDependenciesID=69f9038a8b23a445f3df1707d6c67593 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Meshes/GardenColliders_Mesh.fbx
+  importAddress: Guid(4cdef5a5efbf11540b711808ffd65d12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Meshes/GardenColliders_Mesh.fbx using Guid(4cdef5a5efbf11540b711808ffd65d12) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '50160ebfe26efc0e9964f80b3ab1edc5') in 0.0967531 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bea6a71e6bb008989fdaa942f51872a5 DependenciesID=ecb1a0ac2c64f6e5f0a073ccbf401d81 StaticDependenciesID=a648fa8ddb3680e823a3372e0c7705bf 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 34
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Oasis/Art/Environment/Meshes/Cliff_02_Mesh.fbx
+  importAddress: Guid(81ffa8745fe0fcd4599c3a1d755a38bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Environment/Meshes/Cliff_02_Mesh.fbx using Guid(81ffa8745fe0fcd4599c3a1d755a38bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e222512896ed6d5e81ca67af010edba1') in 3.1480089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d8030eaa4a96ab4706efe9c41687f2e DependenciesID=ce0735d9871ed824e02162fa70f07ea8 StaticDependenciesID=4a362d1f415f9ccf05f6c49721ef68ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 94
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Scenes/Garden/Art/Props/Meshes/DecorationSet_Vase_01_Mesh.fbx
+  importAddress: Guid(db9ed8e9ada4f9e4a9b21a99d4c33767) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Props/Meshes/DecorationSet_Vase_01_Mesh.fbx using Guid(db9ed8e9ada4f9e4a9b21a99d4c33767) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5f20ff0deae4b665f0708dcc66876830') in 0.0709813 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=358c8c08c8a163c194ed970bad4c4547 DependenciesID=45129c5c0de3758771270a4c34a85314 StaticDependenciesID=a620350892b317bf4897125df1acd8b4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000064 seconds.
+  path: Assets/Scenes/Garden/Art/Props/Meshes/CeilingTubeLight_01_Mesh.fbx
+  importAddress: Guid(8e5b9587eef068f47819d0d4346f3520) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Props/Meshes/CeilingTubeLight_01_Mesh.fbx using Guid(8e5b9587eef068f47819d0d4346f3520) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '36d3ef4079c3230a5a1649e5fe7b4c61') in 1.8848073 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5d33f7cb9987ce7458509a16d96d12d DependenciesID=0d597f29ee2bc9694f03105f3a039fc6 StaticDependenciesID=3cc57c1c94e0abecf16b4c1b4698c10c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/DoorGlass_100x200_02_Mesh.fbx
+  importAddress: Guid(9a3b4474612d22b4fba1fadae1745a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/DoorGlass_100x200_02_Mesh.fbx using Guid(9a3b4474612d22b4fba1fadae1745a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f34a77ffb4eafed45dc5eadb09c3bbcb') in 0.082825 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b5699280c575aa3ba0a6b4781d3a965f DependenciesID=d479bf722f9eb7ecf49c8ea0b5542bc0 StaticDependenciesID=578f8b8ca24d94da907a41f121534b41 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 31
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/Ceiling_600x600_01_Mesh.fbx
+  importAddress: Guid(7fd01adfa94150f4abf967b7abce3a2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/Ceiling_600x600_01_Mesh.fbx using Guid(7fd01adfa94150f4abf967b7abce3a2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ed11d0aa3728a4263c99084f7d6bf202') in 0.1003305 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=18073e282dfb42845cbde81352582b0e DependenciesID=0f30f39c515f1fd16e50c02279bc15c6 StaticDependenciesID=50a29a2d7ecfa528c4ad0d019846ad30 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 28
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Meshes/Ground_Gravels_01_Mesh.fbx
+  importAddress: Guid(8a52b4ad72d7dd546ab2600e6204200a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Meshes/Ground_Gravels_01_Mesh.fbx using Guid(8a52b4ad72d7dd546ab2600e6204200a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '219714957b357c39446eb516077e3009') in 0.0256889 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4555f7eff87b5b2d95b9fd68e2fc7a91 DependenciesID=ad59af0725087b274c1cdd6056c03fff StaticDependenciesID=2a63a56495b918184826429a752aa391 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Meshes/Ground_Gravels_02_Mesh.fbx
+  importAddress: Guid(b1b17c4b8eb4628488472eb8a0460699) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Meshes/Ground_Gravels_02_Mesh.fbx using Guid(b1b17c4b8eb4628488472eb8a0460699) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5348df596b65f4e5341f8ad2109bbc25') in 0.0268231 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a76a77e093c3bd412b1455eda8f3de54 DependenciesID=9c86323bee6ca9488fc6aeb75ba27b67 StaticDependenciesID=07f7c84a6e0849cbfbd751ab44511fb0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Meshes/Carpets_Big_01_Mesh.fbx
+  importAddress: Guid(d85636849d4d6e44e87b3e24cccaa1c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Meshes/Carpets_Big_01_Mesh.fbx using Guid(d85636849d4d6e44e87b3e24cccaa1c6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'aa56406a67c6faf15d2d6d16bbf85d80') in 0.0691855 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=364b773a057adb58fcd1ffc2d17ef348 DependenciesID=bef302e97c46b60967f4f9832667667e StaticDependenciesID=f881b8c0605d1f57ce418fdb55ada251 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_10X120_01_Mesh.fbx
+  importAddress: Guid(8d2e380d64fae0b48910c889780edfe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_10X120_01_Mesh.fbx using Guid(8d2e380d64fae0b48910c889780edfe4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f252dda7925c42af5bd65620bbbf51b8') in 0.0537555 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=022ee1ab7a60afbd65c3fabe8f11cb15 DependenciesID=3d30e1ea726a6dd901d1c660930adcb9 StaticDependenciesID=b22eda5544fd8d245d69ae23acb0bbfd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Meshes/RippleVertexColor_Mesh.fbx
+  importAddress: Guid(2d95479f92ead4745bd211d0673789dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Meshes/RippleVertexColor_Mesh.fbx using Guid(2d95479f92ead4745bd211d0673789dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e32fddc2a6aaf43cd1a5e695206e2d46') in 0.0291518 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fc3c6b9b6352d56f80b9a76373b36e8 DependenciesID=d9337e0c60cf460ae4f52eb08d5d7d83 StaticDependenciesID=92f38a677da66b3a9c11e60ee555c213 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Scenes/Garden/Art/Props/Meshes/Cushions_01_Mesh.fbx
+  importAddress: Guid(40a242b4acc46b142abe05e9ee884499) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Props/Meshes/Cushions_01_Mesh.fbx using Guid(40a242b4acc46b142abe05e9ee884499) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '60974a9e022a2af9e40ec85aef218ddb') in 0.0677191 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55994faacbbae180fc8ebdf824423c52 DependenciesID=efa965822f8b73d0c51b5f610fc7f990 StaticDependenciesID=337dc782aa941a33c10f533265cd63e2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_13x16x380_01_Mesh.fbx
+  importAddress: Guid(e4e9d833e012dd148a2bcfed2c7e6b1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_13x16x380_01_Mesh.fbx using Guid(e4e9d833e012dd148a2bcfed2c7e6b1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ac7ae42509359f23877955d76cae541e') in 0.0820729 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d00ab424796081e5d7bc534680f6e426 DependenciesID=58d35f8d44fcb96d230c8074272b0675 StaticDependenciesID=d936b7fd7d2e43067387650a22328762 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Meshes/BambooGroup_Mesh.fbx
+  importAddress: Guid(32b93e2a280a17d41847eec47eed33d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Meshes/BambooGroup_Mesh.fbx using Guid(32b93e2a280a17d41847eec47eed33d5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ee2751753a45421563729972451388bf') in 0.0751392 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=230d3fca1ba7dbf13c9c2bdcff61851b DependenciesID=041459d990044586f16af6c991a4e2ea StaticDependenciesID=e461aa13e31a43f788139d1928df5891 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/Door_SlidingRails_400x200_01_Mesh.fbx
+  importAddress: Guid(ccb2f8f89415f03448d87c3127ef09ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/Door_SlidingRails_400x200_01_Mesh.fbx using Guid(ccb2f8f89415f03448d87c3127ef09ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9ec375eb799e18e9cacd83890c32d163') in 0.0524552 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=86555d2ab4cd79aa8e01c3574c8037c6 DependenciesID=c6af3f18722d6ef9d3e4ca28c5770bc4 StaticDependenciesID=1391a973216b72607b0181d67cc5779e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_13x16x215_01_Mesh.fbx
+  importAddress: Guid(a5a350949a4533a4ab1da1f0289e45b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_13x16x215_01_Mesh.fbx using Guid(a5a350949a4533a4ab1da1f0289e45b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '66f3eddb60a65d4890eaf699018215b5') in 0.0554384 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98667e9b5171363916ec51f2c86ceea8 DependenciesID=87542a5d9f8b9a6caad0cc3f3b9291d0 StaticDependenciesID=56d14ea2dc575e971b8a1648016fa546 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 19
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_20x330_01_Mesh.fbx
+  importAddress: Guid(5a312b8d490171f439646af0dc2c8597) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Meshes/BeamWooden_20x330_01_Mesh.fbx using Guid(5a312b8d490171f439646af0dc2c8597) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cc0dc6eb089d290229175e25b14ac9ba') in 0.0656942 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f83d25b4d3b30c1fcb41d113e3f22894 DependenciesID=ad4357a72fd54777a4b98f9ba5e0cea4 StaticDependenciesID=e5448ac5d1ae6b34f61934a195fc5358 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 24
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
