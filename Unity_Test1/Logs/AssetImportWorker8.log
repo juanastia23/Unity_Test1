@@ -1,0 +1,1211 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/staging' branch; Version is '6000.4.9f1 (f7258d6eebbe) revision 16197005'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Enterprise' Language: 'en' Physical Memory: 49021 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-JuanDavidAstiasuainz" at "2026-12-17T18:13:35.4751989Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T18:13:35Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.4.9f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker8
+-projectPath
+C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1
+-logFile
+Logs/AssetImportWorker8.log
+-srvPort
+58438
+-licensingIpc
+LicenseClient-JuanDavidAstiasuainz
+-force-d3d12
+-job-worker-count
+7
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1
+C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [22412]  Target information:
+
+Player connection [22412]  * "[IP] 10.40.1.52 [Port] 0 [Flags] 2 [Guid] 2555402278 [EditorId] 2555402278 [Version] 1048832 [Id] WindowsEditor(7,N-P2-03-03) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22412]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2555402278 [EditorId] 2555402278 [Version] 1048832 [Id] WindowsEditor(7,N-P2-03-03) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [22412] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [22412] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 7
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 14.26 ms, found 4 plugins.
+Initialize engine version: 6000.4.9f1 (f7258d6eebbe)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/JuanDavidAstiasuainz/Git/Unity1/Unity_Test1/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 5060 (ID=0x2d05)
+    Vendor:          NVIDIA
+    VRAM:            7896 MB
+    App VRAM Budget: 7128 MB
+    Driver:          32.0.16.1047
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56016
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-JuanDavidAstiasuainz"
+[Licensing::IpcConnector] LicenseClient-JuanDavidAstiasuainz channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-JuanDavidAstiasuainz-6000.4.9" at "2026-12-17T18:13:37.0201413Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 28632, path: "C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              6691c79500cd477c99ec3c6ccf6123b3
+  Correlation Id:          933c7d5ea2c931eb819ce3967bf175ed
+  External correlation Id: 4008334432110447903
+  Machine Id:              jrBWbT3ljpfoMZMmpMhEQKxMDBM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-JuanDavidAstiasuainz-6000.4.9" (connect: 0.00s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-JuanDavidAstiasuainz-6000.4.9-notifications" at "2026-12-17T18:13:37.0318063Z"
+[Licensing::Module] Licensing Background thread has ended after 1.56s
+[Licensing::Module] Licensing is initialized (took 0.09s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 1375651209375-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.4.9f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.109123 seconds.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.558 seconds
+Domain Reload Profiling: 1361ms
+	BeginReloadAssembly (203ms)
+	RebuildCommonClasses (51ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (216ms)
+	LoadAllAssembliesAndSetupDomain (309ms)
+		LoadAssemblies (199ms)
+		AnalyzeDomain (296ms)
+			TypeCache.Refresh (294ms)
+				TypeCache.ScanAssembly (278ms)
+	FinalizeReload (560ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (120ms)
+			BeforeProcessingInitializeOnLoad (124ms)
+			ProcessInitializeOnLoadAttributes (144ms)
+			ProcessInitializeOnLoadMethodAttributes (76ms)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.OpenImageIO.Editor.Tests.dll at Library/ScriptAssemblies/Unity.OpenImageIO.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Settings.Tests.dll at Library/ScriptAssemblies/Unity.Settings.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Tutorials.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Tutorials.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Tutorials.Core.Tests.dll at Library/ScriptAssemblies/Unity.Tutorials.Core.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.VisualEffectGraph.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.VisualEffectGraph.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.38 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.921 seconds
+Domain Reload Profiling: 2013ms
+	BeginReloadAssembly (268ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (51ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (631ms)
+		LoadAssemblies (498ms)
+		AnalyzeDomain (290ms)
+			TypeCache.Refresh (183ms)
+				TypeCache.ScanAssembly (164ms)
+			BuildScriptInfoCaches (89ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (922ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (27ms)
+			BeforeProcessingInitializeOnLoad (190ms)
+			ProcessInitializeOnLoadAttributes (262ms)
+			ProcessInitializeOnLoadMethodAttributes (94ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 4.02 ms, found 4 plugins.
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 5822 unused Assets / (6.4 MB). Loaded Objects now: 6731.
+Memory consumption went from 186.8 MB to 180.4 MB.
+Total: 10.101000 ms (FindLiveObjects: 0.983300 ms CreateObjectMapping: 0.787800 ms MarkObjects: 5.014100 ms  DeleteObjects: 3.312700 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 13671.386574 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Materials/ConcreteWall_02_Mat.mat
+  importAddress: Guid(5aed48a087e69b343b27e03f116fbd1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Materials/ConcreteWall_02_Mat.mat using Guid(5aed48a087e69b343b27e03f116fbd1c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'adf4fef6571bec05e4fdac86c29c0991') in 2.3494925 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d45d48c5c9a823329f7cfefeb8606280 DependenciesID=205e8cabba7e9ae38a9dac628094135d StaticDependenciesID=1c16a38c139bfa1a8e030041f143e30b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Scenes/Terminal/Shaders/ScreenBlockerDissolveUnlit_Graph.shadergraph
+  importAddress: Guid(f58145f9851698e409f2e60a65130bb6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/ScreenBlockerDissolveUnlit_Graph.shadergraph using Guid(f58145f9851698e409f2e60a65130bb6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a3d2a6b10f9d683ee1c0c77d754dc227') in 0.2568837 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3cb1cc4cdf2c9463e56795e8f741cf89 DependenciesID=cbcefb523f89c842e31aa9a61baf17e4 StaticDependenciesID=4aeff57b41116e1ae6870961eaa02af2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/SharedAssets/FirstPersonController/Mobile/UI/UI_Cirkle_Graph.shadergraph
+  importAddress: Guid(5af491cbf047d445b988258c5a51ac1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SharedAssets/FirstPersonController/Mobile/UI/UI_Cirkle_Graph.shadergraph using Guid(5af491cbf047d445b988258c5a51ac1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '88d7953bfafbeb4e0c067d003c291dbe') in 0.2249484 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=01f127a195ee3f38e0777cb2edddb031 DependenciesID=8fdcd3ee561096c9d0332bbb45a9d3a3 StaticDependenciesID=5d7e4bc7fffb7075815cc643c7da5ba8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Scenes/Garden/Art/VFX/Materials/UnlitParticleAlpha_Mat.mat
+  importAddress: Guid(a0bb4c6cf0293bb4385917b0b0a4124f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/VFX/Materials/UnlitParticleAlpha_Mat.mat using Guid(a0bb4c6cf0293bb4385917b0b0a4124f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '59e3a34d6f7ef7945bffe8506658cc79') in 0.0251362 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=590ee50455cd50fad969fafffa8a7e74 DependenciesID=063bf5ba25c94689aa42e364bc3a4c92 StaticDependenciesID=2edec23bd4afeea2cb8e51c5d013667b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000088 seconds.
+  path: Assets/SharedAssets/Shaders/WetnessDecal.shadergraph
+  importAddress: Guid(ccb856833d228344ca1a5694af1771b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SharedAssets/Shaders/WetnessDecal.shadergraph using Guid(ccb856833d228344ca1a5694af1771b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b67f40af6de6eea3e86c3ebdf0f8fa53') in 0.8981276 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2083989bd484ea4d56a830983b4102e DependenciesID=90a5983b7325e2590e51da62b62ad936 StaticDependenciesID=30bdcf20e5c29e41e42fa610b897e6df 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 57.055537 seconds.
+  path: Assets/Scenes/Oasis/Shaders/OasisVegetationGraph.shadergraph
+  importAddress: Guid(275559749bbab5e4aa76b9e6a7b48b42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Shaders/OasisVegetationGraph.shadergraph using Guid(275559749bbab5e4aa76b9e6a7b48b42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd16822bbe86f59c998fe36b677c098a8') in 0.0406538 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8ee07e42dd613e10c8cf25b1814628b DependenciesID=f8d29717a198484a24386640f2ec0a1b StaticDependenciesID=6fa339a8f449fb53e4805d605daa6769 
+Number of updated asset objects reloaded before import = 9Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Garden/Art/VFX/Materials/SmokeTrail_Mat.mat
+  importAddress: Guid(0d9ec6208b2e2fa4ebfa8e98573a71eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/VFX/Materials/SmokeTrail_Mat.mat using Guid(0d9ec6208b2e2fa4ebfa8e98573a71eb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f6ad77b55a05f4025863f5fd3d2f5973') in 0.2327444 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c811897f06a1680252c60cff2c80ff46 DependenciesID=5d6fd4dca5c04c4638b224ee0b1d1b48 StaticDependenciesID=7ca84406dd428639f051eb424351eb7e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Scenes/Garden/Shaders/Waterfall_Graph.shadergraph
+  importAddress: Guid(7aeb78ad27d0bba46af16427fd2ffba5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Shaders/Waterfall_Graph.shadergraph using Guid(7aeb78ad27d0bba46af16427fd2ffba5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'db4aae04c801584b3f54447d3f599091') in 0.0306971 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70417d4aeb2fd363a52dfa7bce89f988 DependenciesID=baeb8d35ff32d7ed0c694d9ca0bbaae2 StaticDependenciesID=e7d091c246a8633d8ef805dca50ff57b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Oasis/Art/Architecture/Materials/Tent_Strings_01_Mat.mat
+  importAddress: Guid(62431946fff044e79b083bad36daf9b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Architecture/Materials/Tent_Strings_01_Mat.mat using Guid(62431946fff044e79b083bad36daf9b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '96ba795b0f19fb03ee30115f394697c7') in 0.0392048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7c108c404b673924cdb687734b5f7499 DependenciesID=c5536865a63b6298b4f706096c75deea StaticDependenciesID=4305377d14c8abfdb58a523c7000bf3b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Oasis/Art/Architecture/Materials/Tent_01_Mat.mat
+  importAddress: Guid(f6d077c1be6a246939ce3fe24c90113d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Architecture/Materials/Tent_01_Mat.mat using Guid(f6d077c1be6a246939ce3fe24c90113d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1466b9c965f7fb49f51861f7d513cb06') in 0.0349849 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbae3be8dd43ca1138c78852051a8aee DependenciesID=e2151277a4c7df73ccadbf1874b3db76 StaticDependenciesID=e405a28f6b3191497822e70991d8c946 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Materials/TrimWooden_02_Mat.mat
+  importAddress: Guid(95ea9c505c9d49041a000dd8eaa5473e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Materials/TrimWooden_02_Mat.mat using Guid(95ea9c505c9d49041a000dd8eaa5473e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1fb83b80bc879f49691df9ab5dcaf897') in 0.0259272 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e72340430648674bf89e32a3622447d DependenciesID=2d91f6611176b2c90d8a93ddce82a7eb StaticDependenciesID=f06571a253e72d28c54c12b846a200a8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Scenes/Cockpit/Shaders/WormBeamHit.shadergraph
+  importAddress: Guid(bededa47883a94181a1a518c18040b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Shaders/WormBeamHit.shadergraph using Guid(bededa47883a94181a1a518c18040b0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd5b15a4dfe67e2ca85c0e5b63780115e') in 0.3051503 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12285532d980f79bd1970769cf9756ba DependenciesID=8bccc2a2552c085bf45f78784f2927f4 StaticDependenciesID=e08925eae3b0184b25971f1fb5673efd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Shaders/SG_EnvironmentShader.shadergraph
+  importAddress: Guid(2b1f1c30c66a7c848b4912e1443af584) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Shaders/SG_EnvironmentShader.shadergraph using Guid(2b1f1c30c66a7c848b4912e1443af584) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3b7d9cb99f629da531c1e0a76a8a9c5e') in 0.0252127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7fc7d24c2ec45403917e99e0ec42085f DependenciesID=9c5117b7297620b93976319a8e2b403d StaticDependenciesID=96d447fec31c6d9197676c3547bdaafd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 7
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Scenes/Garden/Shaders/Vegetation_Graph.shadergraph
+  importAddress: Guid(afd8c55393e7d864899737fad8bd9b47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Shaders/Vegetation_Graph.shadergraph using Guid(afd8c55393e7d864899737fad8bd9b47) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bbea495cbecca7db50054e2382685800') in 1.622035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=252332612d1dfc738745668ea1a63c89 DependenciesID=25f15d1b7c243ed2a3df60097f03c62b StaticDependenciesID=c339e0301ae83a7566c12c2601b40cf5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 701.444590 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b35fda3360ccbf207ec877ef8975e1f3') in 0.1839804 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=df8b279eadaddfe4efa4bab8285fb814 StaticDependenciesID=96222de47d1dda19d8cadac62d953d6d 
+Number of updated asset objects reloaded before import = 9Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 447.566120 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '355110091ac6c57343a189683f73dc23') in 0.166969 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=3c6d571ba5be52ee1075e3f50469a646 StaticDependenciesID=1adb0da915b1373993e4bd224fe2da63 
+Number of updated asset objects reloaded before import = 2Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 34.144191 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3a9edbc1510a4c1c190a7d4eb7184166') in 0.1493677 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=0fa2f870f8dfe97caf9ee5aba15a46ed StaticDependenciesID=1416e54b1cd84212f0a6c6077d6c6c6a 
+Number of updated asset objects reloaded before import = 2Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 31.517588 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '01c34442bafeaa921fc83d83f6e84aed') in 0.1545607 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=ac2c9894146e68925d6caf5fbeb73f13 StaticDependenciesID=ed7437c9d7f110d5691a15f12d1fe169 
+Number of updated asset objects reloaded before import = 2Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 95.658252 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'afa2f3e1765d16c2349dae042b9351c4') in 0.1591854 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=34759f838e32213da5f8e02c8d289d28 StaticDependenciesID=987b3cc4cb2121547970549a32a8d40c 
+Number of updated asset objects reloaded before import = 2Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 46.849547 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bcf8625ed0598e4dca17bb9cf3cf647f') in 0.1525248 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=8dd4c3c66cdc472fd073fa731991bef6 StaticDependenciesID=d35d1759910fb98cff103f2e611011b7 
+Number of updated asset objects reloaded before import = 2Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 24.899831 seconds.
+  path: Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph
+  importAddress: Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Shaders/17-12-2026/CromaticAberration.shadergraph using Guid(5b9ccc4e8ff34cf45a3bcc286b13635c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6d79c6db6d7df1847112714b967c6afc') in 0.1458881 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89a1024948a74f200971d51369aa9576 DependenciesID=8b9d3ecf425acbf6f9ea39f5b425f324 StaticDependenciesID=370a78a92372223651dd78eba3992870 
+Number of updated asset objects reloaded before import = 2Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 245.816644 seconds.
+  path: Assets/Scenes/Garden/Art/VFX/Materials/ParticlesBlackDot_Mat.mat
+  importAddress: Guid(2df63f32f3938914a94261b66cc134bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/VFX/Materials/ParticlesBlackDot_Mat.mat using Guid(2df63f32f3938914a94261b66cc134bc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a4536452f062746af8bbd0f573df29e7') in 0.4114893 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6acdf9583a9390ce2af17bfa0ec6052d DependenciesID=b803c86429ad772f6a4ed52e977bef54 StaticDependenciesID=dd2740ebd959e7f33f6b7dde725152fc 
+Number of updated asset objects reloaded before import = 7Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/UGUI Canvas Meter.shadergraph
+  importAddress: Guid(9d4e8ca8c5046914c87ca6ccef140dac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.shadergraph/GraphTemplates/Cross Pipeline/UGUI Canvas Meter.shadergraph using Guid(9d4e8ca8c5046914c87ca6ccef140dac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7b77632bdf0a59343a8588716bb2430b') in 0.2339867 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc3abd02b0dfe3b7435af222c6ac160b DependenciesID=92c44f37851f95fc9a61d73b6c6981b1 StaticDependenciesID=64678502c437f71d20c44e7380f817d4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000068 seconds.
+  path: Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/Terrain Standard 4 Layers URP.shadergraph
+  importAddress: Guid(bc3def193b270c649b041063a70a1a1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.render-pipelines.universal/Editor/ShaderGraph/GraphTemplates/Terrain Standard 4 Layers URP.shadergraph using Guid(bc3def193b270c649b041063a70a1a1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fefbceb85ca8005b7628f8b47c7235bb') in 2.0895276 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1bc1675515cf56a6018ec37d45535807 DependenciesID=43238c9e15edf59735867cb224d47358 StaticDependenciesID=d6873bd008b12b07a2a018496dd3f546 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 1351.748039 seconds.
+  path: Assets/Scenes/Cockpit/Art/Environment/Textures/Asteroid_T_N.tif
+  importAddress: Guid(3483be15e55e34c5e9c363938b106ac4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Environment/Textures/Asteroid_T_N.tif using Guid(3483be15e55e34c5e9c363938b106ac4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter)[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+ -> (Import Result ID: '9525b3dd87e55a8e2948aa9777e9a8f3') in 0.0474374 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abc3d9c6a62812c3c49e2a44b7b80f0c DependenciesID=c48d55ada9114f61ed91444daf6ec899 StaticDependenciesID=bee1ebe35d0beb185221e3662d9ccaab 
+Number of updated asset objects reloaded before import = 8Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Scenes/Cockpit/Art/Props/Textures/Boids_T_LMAO.tif
+  importAddress: Guid(6c833ac3c0ca445fbbf0600076cacc77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Props/Textures/Boids_T_LMAO.tif using Guid(6c833ac3c0ca445fbbf0600076cacc77) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f532c2c5bcaafa4b00e1dffbd4b3894f') in 0.0154474 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=576378b35a2cfec2ee7735e97f7b14ec DependenciesID=6bcdee7178100aa39912c4f37a53d092 StaticDependenciesID=f56e41511d853081f1436ae14bb737c4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Scenes/Cockpit/Art/Props/Textures/Cockpit_T_Palette.png
+  importAddress: Guid(e0642e0ad5c566e408d6cafc5900497c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Props/Textures/Cockpit_T_Palette.png using Guid(e0642e0ad5c566e408d6cafc5900497c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '70409dd4c3f8e7a27483c0b697747469') in 0.0085741 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d022210611d3c3cea40bf38645f9610 DependenciesID=58c160b2fd81e5f16aa13a68c28e1ef6 StaticDependenciesID=7f177cf3de7a2432b0535a922f375518 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Textures/Door_01_T_Mask.png
+  importAddress: Guid(41ad4afc11a5c784f89cd24520066892) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Textures/Door_01_T_Mask.png using Guid(41ad4afc11a5c784f89cd24520066892) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '62421ddb38d04311a12e1a71fe63c956') in 0.0086517 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2930b897e59176cdd2e52d828dcc4787 DependenciesID=8d85dc9ba0d2b505f576abbd4988475b StaticDependenciesID=bbf5bc3839cf905b047ce9c9fb0bef92 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Tutorials/Images/GraphicsSettingsPage3.png
+  importAddress: Guid(40ff982854f08d146a816c62b8fbacad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorials/Images/GraphicsSettingsPage3.png using Guid(40ff982854f08d146a816c62b8fbacad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f859f0f8309f65e64d99b78d0f6b634f') in 0.0088587 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f585c3ef4f0a70c687bed38f4e6e68b1 DependenciesID=44b389901feee13f24651b49bd8a69fb StaticDependenciesID=3cda500d136aa3bb305b441b3876354e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteWall_01_T_MAOS.png
+  importAddress: Guid(86d888f4286403a42bb276472aea5f06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteWall_01_T_MAOS.png using Guid(86d888f4286403a42bb276472aea5f06) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '48ef318f4e6085fa0c79cae23149a957') in 0.0094404 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dcfeab14263e277ad6dc4d0dccc586a0 DependenciesID=5a544e2b27633d562db9846674701fca StaticDependenciesID=cacc55094823f02adff2c43660abf198 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Textures/BambooStructure_01_T_N.png
+  importAddress: Guid(6d825b70c77f04841963d59d167584b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Textures/BambooStructure_01_T_N.png using Guid(6d825b70c77f04841963d59d167584b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'cc69c3a30669f6ce5859ca05555301d6') in 0.0093621 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34ce5575052af68984a2bea64d2bd234 DependenciesID=8b7c3bd9e6a2963119674b2df0cd654f StaticDependenciesID=01eb60853ca43c1b99f3a6e140ab80c6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/Cockpit/Art/Props/Textures/Glass_T_Noise.png
+  importAddress: Guid(cbeaaa58b351343a1acd97edafdb1ba2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Props/Textures/Glass_T_Noise.png using Guid(cbeaaa58b351343a1acd97edafdb1ba2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4e7d979e2a251b2493402d63f70f6f40') in 0.0060694 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=abde6729a0d33f8bffafb3c3b698279e DependenciesID=efa4d8e0d2de2034a143ad7d04778976 StaticDependenciesID=5a6235445f8a6388599ba85dff4e2c57 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/DarkBaseBark_T_N.png
+  importAddress: Guid(ac22c82a25cf7a740a4b019aec336f8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/DarkBaseBark_T_N.png using Guid(ac22c82a25cf7a740a4b019aec336f8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '33a62e3b7fe5d953e622ebdc8bc7fc41') in 0.013683 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d8c6937cfc3e47f356f63ba47d6aced DependenciesID=ba5048dae62abdf307c540e06f713079 StaticDependenciesID=433116ed0033d699b699a66dc031203c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Textures/Gabor/Gabor 14 - 256x256.png
+  importAddress: Guid(cd81d88a5f50bb146b2fcc2ce1f0edac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Gabor/Gabor 14 - 256x256.png using Guid(cd81d88a5f50bb146b2fcc2ce1f0edac) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0a666749ad4574c4d3ab2fefa4d98cda') in 0.0094507 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2031be500ed13b5e854a4655e85865d9 DependenciesID=08d4ec0f4449817ad2a1e674989abd0b StaticDependenciesID=5bd4ea6b14e6bf00716c346b6f7b94bc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Textures/Craters/Craters 12 - 256x256.png
+  importAddress: Guid(f0dc10e9ff8fbad47880380e2bb78e32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Craters/Craters 12 - 256x256.png using Guid(f0dc10e9ff8fbad47880380e2bb78e32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7317ab19eb9e9b22b58a629470077f0c') in 0.0075139 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c68530c1b5270cf94b28b1bd5605bf09 DependenciesID=a3c101537978fd0b9b1939b2d29f9651 StaticDependenciesID=166bec5e64a2da455934421a18865ae6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Textures/Cushions_01_T_N.png
+  importAddress: Guid(2bddeefcada7cf34f922103c016e1781) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Textures/Cushions_01_T_N.png using Guid(2bddeefcada7cf34f922103c016e1781) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b4aec09be3495ee4635bf81c06f521f8') in 0.0114263 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43dbcc688ac012d0c1a2a1c0c6e9cf0d DependenciesID=c7e53ea1d3686a73691a783552e34c99 StaticDependenciesID=86e6ef7b8f7da901cba8622560f1f114 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scenes/Oasis/Art/Environment/Textures/BigRock_01_T_AO.png
+  importAddress: Guid(4d6889a11e520374b93e72af61f26142) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Environment/Textures/BigRock_01_T_AO.png using Guid(4d6889a11e520374b93e72af61f26142) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd36240404e1f5e7390d57a880ea0fc1d') in 0.0085625 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4085e1e8a35c5de3c4b5004cc77e68f DependenciesID=a4a33588b942d1b0893ddd23acfd1642 StaticDependenciesID=55ccde30c0405d654a599f09f138802a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Textures/Grass_01_T_H.png
+  importAddress: Guid(e9b44df76e8546f4d807ca8feb8089de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Textures/Grass_01_T_H.png using Guid(e9b44df76e8546f4d807ca8feb8089de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ce6fe2a4c74f485a41498f04fdecdadb') in 0.0166774 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d11e6b4db03196e79ea95f76641b013a DependenciesID=26af800cc9cc36eb9a346b004f1b96e5 StaticDependenciesID=568e5d7aa1fd864f79e0b581104a0a4e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/DarkBaseBark_T_Mask.png
+  importAddress: Guid(61ce1cae2bf010c4bad3832b7b6c8b4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/DarkBaseBark_T_Mask.png using Guid(61ce1cae2bf010c4bad3832b7b6c8b4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '965603d032e33da57db09efe4080adeb') in 0.0078881 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59d211a50c953f2a006e09f722e56ec8 DependenciesID=fb7627f7d53eff5c97c3f6e4e8be2c76 StaticDependenciesID=5216daba5472cb5efc84e85417e09f51 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Tutorials/Images/BakedLightingPage3.png
+  importAddress: Guid(20e448dbd8012d14b93e7ee9286b18b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorials/Images/BakedLightingPage3.png using Guid(20e448dbd8012d14b93e7ee9286b18b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '19794626a4d1be3bb129adedc3615d84') in 0.0073603 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3a8f9d5169d8a6b60b8dc3fe6a1f1873 DependenciesID=3a4c7c37f0e2b417de3f0e775dc38577 StaticDependenciesID=4c0988f2a3fbc6da9936cce16b29bef5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Terminal/Art/Props/Textures/Brass_T_MAOHS.png
+  importAddress: Guid(abf401c1b716a5449a005a82e7b84f23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Props/Textures/Brass_T_MAOHS.png using Guid(abf401c1b716a5449a005a82e7b84f23) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c1bfd6b587f002395fe434510432be27') in 0.0179486 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d80ee61b5d6e46c3ff5b560ad9b4f61d DependenciesID=73c0d9ba1fdef3c36219a9a07f055a32 StaticDependenciesID=dc97cbcadff1f769fc7452255d1fa22c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Textures/Grainy/Grainy 14 - 256x256.png
+  importAddress: Guid(0f1887c837e081f44a88d55a4ed7edad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grainy/Grainy 14 - 256x256.png using Guid(0f1887c837e081f44a88d55a4ed7edad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'aaff76eb6f04d74aaf2622ee716382a0') in 0.0111731 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20a9e7b550a7995fa1e0780c8558869d DependenciesID=ef85ac7be321f15ec97a4d66973a4515 StaticDependenciesID=a706768a22613c400821b06f8cbad48b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Textures/Door_01_T_A.png
+  importAddress: Guid(79a19c16c1fb33b499cd26ba2552dedc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Textures/Door_01_T_A.png using Guid(79a19c16c1fb33b499cd26ba2552dedc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8058de75552cb080aaf39b991948c7cf') in 0.0070492 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=76775a1d40907e16544fd6b035dff838 DependenciesID=b7195b1f486c058a6470a36060d281be StaticDependenciesID=f4dc88ad8741be8381875c5000ab33b1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/GardenVegetation_T_N.png
+  importAddress: Guid(2802c530ebdf6664ba0f8f4c0d827786) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/GardenVegetation_T_N.png using Guid(2802c530ebdf6664ba0f8f4c0d827786) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '955a89aa1f06568425697ca24d4e76b9') in 0.0085679 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=501c1bb91b7e48aa3a82dcb6dcde22f8 DependenciesID=6ec219a04fefaf3b8d104a99850ccf1c StaticDependenciesID=98a235670a72e5c3d2606bf7704715e5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Textures/Carpets_01_T_MS.png
+  importAddress: Guid(e5e1b3bf701975d4f87b4f6322c78681) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Textures/Carpets_01_T_MS.png using Guid(e5e1b3bf701975d4f87b4f6322c78681) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '524397fb438e910a0fb0b096963bc070') in 0.0104192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4b8dd4956ebe3b32d579ad2ded9ed8a DependenciesID=8d6fa626addeaccc6c2cab7c1c5a2493 StaticDependenciesID=0fce8019b138669d36e9713a0da95ab2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Textures/Grass_01_T_Mask.png
+  importAddress: Guid(9b4e4b5b426f4db439897a2e39cf9c55) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Textures/Grass_01_T_Mask.png using Guid(9b4e4b5b426f4db439897a2e39cf9c55) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a851067c4c610826ed38950fb64de143') in 0.0097889 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26a50a291a2627c00bd6934ab8bb9371 DependenciesID=44ae8ff4021c3b215fa56cc696396257 StaticDependenciesID=53da8c4493087d6e3be666572438f54e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Textures/Craters/Craters 9 - 256x256.png
+  importAddress: Guid(836e747bddc2aa74abdc1ad8008f995b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Craters/Craters 9 - 256x256.png using Guid(836e747bddc2aa74abdc1ad8008f995b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'aaf447be38361000afa8245b45eea686') in 0.009086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0dfe39d41cf5c519057c23e56bda6ee DependenciesID=df84156d6901eb63c65e827226c7720d StaticDependenciesID=136f6c88c5319111d61b8d8c86bcd62f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scenes/Oasis/Art/Environment/Textures/Cliff_02_Main.png
+  importAddress: Guid(69042709d7e485c4c9a5e8fca56fa4e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Environment/Textures/Cliff_02_Main.png using Guid(69042709d7e485c4c9a5e8fca56fa4e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e93e02b8410271e70dfe1064cd8cb14d') in 0.0101541 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f788da45fe527ad4d3824149edddb46 DependenciesID=33bd651ba84f80ed2f0aae073035fa87 StaticDependenciesID=00a27a9861e87c2927d606f2d444d097 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/Concrete_02_T_N.png
+  importAddress: Guid(268bde2f50b67594b8e526f84a55d50b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/Concrete_02_T_N.png using Guid(268bde2f50b67594b8e526f84a55d50b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bb894f8243675c4135fb4d552d60267b') in 0.0084565 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e896603603e3a0ddc7f0831f70bdd4cc DependenciesID=1e8cf7d98249e74e4393500e3074d28e StaticDependenciesID=d1f49d7bc9ed5df546a1e853c7ee139c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Oasis/OasisScene/DepthCapture_DepthTile.png
+  importAddress: Guid(e2d6177a917604026b4bbf5f3d4a9da7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/OasisScene/DepthCapture_DepthTile.png using Guid(e2d6177a917604026b4bbf5f3d4a9da7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'eb33e40197a8b474d665b83603fac746') in 0.0124045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7931d9f56b837f68e9bd83f3b8d17fb8 DependenciesID=5b45006e08ef9c91d5e2f83f03801bab StaticDependenciesID=259ee2029395d6f027989c18660384c5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Textures/Grainy/Grainy 3 - 256x256.png
+  importAddress: Guid(ff97cc3a94135f547a772c0ec69c91b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grainy/Grainy 3 - 256x256.png using Guid(ff97cc3a94135f547a772c0ec69c91b0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fb8d4ee0f5f9849290d2678a128a0547') in 0.0107779 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78ebdf6d6ab352254d64680f2715bc65 DependenciesID=634bf8e06e5d587f64721381e34cdf00 StaticDependenciesID=319c0a96f8347f4deb1ecf0e805c8d94 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Textures/Grainy/Grainy 12 - 256x256.png
+  importAddress: Guid(7f18d94419a8c824f8190a2a14242921) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grainy/Grainy 12 - 256x256.png using Guid(7f18d94419a8c824f8190a2a14242921) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4111e55734ad43f67a3288a998ca4abd') in 0.0085692 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30093131bf695649e6103f66679a4b24 DependenciesID=d4bc44334284afa32b11120fc5f87542 StaticDependenciesID=fc00fa2c73632a24ce8aa2b708fe785b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/Bark_T_A.png
+  importAddress: Guid(9ebb1e2debd20994eba3b47d43b82ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/Bark_T_A.png using Guid(9ebb1e2debd20994eba3b47d43b82ccd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '4b793ceb784edcd6d038c45c650d37e9') in 0.0095126 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d42643e97a357cc2c8e49ca402efd50c DependenciesID=898bd562baa0aaeeb9b63180210f7a34 StaticDependenciesID=3d5d68d135decac231829bedebf41514 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Textures/Gabor/Gabor 2 - 256x256.png
+  importAddress: Guid(74acbb3c4f11d134eb8af7d07b6d896f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Gabor/Gabor 2 - 256x256.png using Guid(74acbb3c4f11d134eb8af7d07b6d896f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'fa83dee2560fcf84671bb5af60e91827') in 0.0093678 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=760f4cd7d4f7cf4833a7dd35306a300d DependenciesID=f0ffb102558bddd025c8ad06e8fbd6dd StaticDependenciesID=733d72420fe6689a523c146caff21144 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Scenes/Garden/Art/Architecture/Textures/DoorGlass_01_T_A.png
+  importAddress: Guid(20f771842cda9184bafad0bd09a79a70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Architecture/Textures/DoorGlass_01_T_A.png using Guid(20f771842cda9184bafad0bd09a79a70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd59211bd49a7879af3f06f6f3931dfdd') in 0.0108893 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0f0acc0dad442112f87f030e76911f55 DependenciesID=65657b7679168e8601250e5dee52fa10 StaticDependenciesID=04a8851a4e83d3b6dfcb10a4002938ef 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Tutorials/Images/Build.png
+  importAddress: Guid(f1ba0ebadc33b77489d240107ab97322) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorials/Images/Build.png using Guid(f1ba0ebadc33b77489d240107ab97322) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd1c7a4cb28f0ce8b5d549824d5e56f19') in 0.0081248 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=60cac2b5f5bf94f97657b656ae1bb0bb DependenciesID=f0fa80e9fe284b35d6daef5d4e1881c4 StaticDependenciesID=a7920034756bd31f454c37c862508ec4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Terminal/Art/Props/Textures/ControlPanel_T_MS.png
+  importAddress: Guid(cd597fae81fd1084b8d64f61ae26a32b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Props/Textures/ControlPanel_T_MS.png using Guid(cd597fae81fd1084b8d64f61ae26a32b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c725b0f446f1dc7a00dbea9926bbc088') in 0.0102895 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=08c79cc4c380f82cba68ee187999be65 DependenciesID=033b85148af92a5d5cc801492538632b StaticDependenciesID=7228a7c525f84c9008a95ef9f99549a6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Textures/Super Noise/Super Noise 10 - 256x256.png
+  importAddress: Guid(3b38d4efab4a70a4e9489334e52995f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Super Noise/Super Noise 10 - 256x256.png using Guid(3b38d4efab4a70a4e9489334e52995f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bc54c91e30d1447d29ffd1fd7798945b') in 0.0096435 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37e3360a3a24f48e11b6287f015d01cd DependenciesID=d21867582a6fc0fca30996f86654552a StaticDependenciesID=b7ea0299abeee5d6a97d936f7c167a1c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Scenes/Terminal/Art/Props/Textures/WhiteNoise_T_mask.png
+  importAddress: Guid(f155b245e32ed9849bbcf9db7c61029b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Props/Textures/WhiteNoise_T_mask.png using Guid(f155b245e32ed9849bbcf9db7c61029b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7d2fabdd54c709109b46d3fda8b931c4') in 0.0069595 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a4f1dd8372deedb45673393a583c52e DependenciesID=19bbcb7069390831b4494dfa965bb7b0 StaticDependenciesID=9fe3c57736149830bffee3b66968dc9f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Textures/Techno/Techno 9 - 256x256.png
+  importAddress: Guid(432d702a53c77474ba7678e67e6010ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Techno/Techno 9 - 256x256.png using Guid(432d702a53c77474ba7678e67e6010ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7c09a3a32fb163679d74a61d89bb16ff') in 0.0073811 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6177ee68d68425a6885c5276fb47dd0e DependenciesID=d584ca6e56162caa94133ce2de587c2b StaticDependenciesID=cd065ff77e93e96850f540b57dd8c75d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 12 - 256x256.png
+  importAddress: Guid(a262697c608f86f4bbca94b5cbd4ebd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 12 - 256x256.png using Guid(a262697c608f86f4bbca94b5cbd4ebd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd70390107bbd01580d41a851a6e49f0f') in 0.0063913 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79624b9d56cff269b3086b9bba2caf9d DependenciesID=4da10617dcbf7ce0377e56c1c6766396 StaticDependenciesID=bcc0feeac071fa6b2936b765bf5600ae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 10 - 256x256.png
+  importAddress: Guid(c74145a5ff50c1f42954d2d2833450f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 10 - 256x256.png using Guid(c74145a5ff50c1f42954d2d2833450f7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '6195f94f23ce0cb5c49416742212cfbc') in 0.0085638 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9311b4172ac27c5f50828c82513a4c5 DependenciesID=9e967ec2c2c64934d91cf3420e66b19f StaticDependenciesID=5bd92427c71ba046c603a936597fc56b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Textures/Techno/Techno 10 - 256x256.png
+  importAddress: Guid(0ba0915a3364f9143a61e1f8c50ca205) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Techno/Techno 10 - 256x256.png using Guid(0ba0915a3364f9143a61e1f8c50ca205) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bfe3dd36225874f06fb273d931b4c4d1') in 0.0078989 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5919441298d7f7fe4806e5b775eec618 DependenciesID=7f184b18545ec65554714009daf4556f StaticDependenciesID=dd5413b0236e1812755fe26e0d2573e5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 9 - 256x256.png
+  importAddress: Guid(fc633105cf374e1439219e3c9d81a22c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 9 - 256x256.png using Guid(fc633105cf374e1439219e3c9d81a22c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c8840b629fe007c88652a4043c911171') in 0.0082279 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b2326129ab169b93b840e9fae766053 DependenciesID=1694cf2c52a57b79023d9cd8a084f19a StaticDependenciesID=6bd91469e0e68b4368ec11ce421147b1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/Knot_T_A.png
+  importAddress: Guid(aa5b0a7aa738dab44b21cac8a04a97ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/Knot_T_A.png using Guid(aa5b0a7aa738dab44b21cac8a04a97ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3fcb7d615526c0d77b9008b4aa33e26d') in 0.0079181 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=794236e552145b82ed281d8e64c53b32 DependenciesID=fce0dbafafa85b6827704435392c807d StaticDependenciesID=83f9163ee83300a036d202e932ba4564 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Textures/Super Noise/Super Noise 2 - 256x256.png
+  importAddress: Guid(9a493ae688423e140abc458249aaa520) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Super Noise/Super Noise 2 - 256x256.png using Guid(9a493ae688423e140abc458249aaa520) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9acbc5ff5c8439668eefe15c4fc7f505') in 0.0065764 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ddd46ffbe19873b81fa0c0190b0dc08 DependenciesID=e17b6d53b28ed129493c77673b718b4e StaticDependenciesID=6ccf3af952ce6b68c82b489e05b4ed6b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Textures/Grainy/Grainy 4 - 256x256.png
+  importAddress: Guid(344fbffdef08d3145a825c49a024167f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grainy/Grainy 4 - 256x256.png using Guid(344fbffdef08d3145a825c49a024167f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1464e5467b5035d46df121785c2b4230') in 0.0094202 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5eaf4b9b675be2d6a1b3a1624be2bab8 DependenciesID=39287d06153cb7f0733b120aa432fba2 StaticDependenciesID=b774d9c0987a6aa0e4435797913d245d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Textures/Techno/Techno 7 - 256x256.png
+  importAddress: Guid(432061b33a11fa24e972a8d006fb7c61) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Techno/Techno 7 - 256x256.png using Guid(432061b33a11fa24e972a8d006fb7c61) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '341b3240840100184fad63b055bcb2b3') in 0.0070116 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3bc30c5be27ef49f1fe4a37ac810773 DependenciesID=5f2387be1013423bae3d218a0ed433b5 StaticDependenciesID=2ef6b473bfa1f8091edb4d7e3df77a51 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/Cockpit/Art/Environment/Textures/AsteroidCluster_T_A.png
+  importAddress: Guid(0bc1d3e40b0584348abc1ae3ed715c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/Environment/Textures/AsteroidCluster_T_A.png using Guid(0bc1d3e40b0584348abc1ae3ed715c42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3cc6f0e674e78458b86bab911dfd0e5d') in 0.008246 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d473ba8b21aa810d131921ac8f86f7a8 DependenciesID=b9e8c2fab8731e58ac105042c411ae77 StaticDependenciesID=e936281e335cf08872be4c646d95cdab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Tutorials/Images/BeforeYouStart3.png
+  importAddress: Guid(6220a2072b650a74185c7df8e54179f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorials/Images/BeforeYouStart3.png using Guid(6220a2072b650a74185c7df8e54179f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '28d3d9ba3c859576cd312f4411bcf9bb') in 0.0089414 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57cc987494a35400118d2d7a0f06de98 DependenciesID=7667740873a804c84990582b0b652944 StaticDependenciesID=245f1af80cb1d08fec922da11a1e89a6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Scenes/Garden/Art/Props/Textures/DecorationSet_01_T_Mask.png
+  importAddress: Guid(c79dc170df3567547a1af9907b391045) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Props/Textures/DecorationSet_01_T_Mask.png using Guid(c79dc170df3567547a1af9907b391045) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd1f3f51f2d0ceb140bedc759aa90fa92') in 0.008829 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdf831a0040a0babe1923ca0eee4e86b DependenciesID=32d0e93780409c5553da3c2e725b3455 StaticDependenciesID=16a5fd541dd6c3d085726009ede87612 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 1 - 256x256.png
+  importAddress: Guid(674502759d593fc419d4f5fad27b58a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 1 - 256x256.png using Guid(674502759d593fc419d4f5fad27b58a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '30e1f8317dedaabd8295d5c5f9fe6964') in 0.007126 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79d626bfd4d911359f6b8c0e11965402 DependenciesID=280ad7307696411a576a726b19f13b3d StaticDependenciesID=fda31456ddf0f7227c66d33da587d308 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/Knot_01_T_N.png
+  importAddress: Guid(133db0350f756764b958e23e66522629) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/Knot_01_T_N.png using Guid(133db0350f756764b958e23e66522629) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '88cc2b75d174862e4fab20c2f9a2cda0') in 0.0078475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28995ab3800f2dec778ef095d57c84cf DependenciesID=8458eaf08bb742dbec16d34a7329a7a8 StaticDependenciesID=1284d2c1c6029e2c9b4901d023a70b34 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Textures/Grass_01_T_N.png
+  importAddress: Guid(6da99a742d8f8ad45ae3304180cf8d8f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Textures/Grass_01_T_N.png using Guid(6da99a742d8f8ad45ae3304180cf8d8f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ccb47e5ee694435ba8f5b6aa99e51fca') in 0.0084615 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e580a4b988fb979f4d977a9d1a78422 DependenciesID=1041560c26941ff32c96fcd6f31feed9 StaticDependenciesID=dc4df510546223c392210a2f055cc162 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Textures/MossNoise_T.png
+  importAddress: Guid(cfb94da85bb15a64b8192667e59c063d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Textures/MossNoise_T.png using Guid(cfb94da85bb15a64b8192667e59c063d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f52a73b1cd1098f91ce39d09ff8de56b') in 0.0076508 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=33aa83a6337bdbd74baadc17ef473a68 DependenciesID=6e17f5d2ea59611e09c9e8363b60f9fa StaticDependenciesID=277ab455cb952992516f0a1691b89b86 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Tutorials/Images/GraphicalFeatures.png
+  importAddress: Guid(bf5b5225ca7f13e428f8add0ab5ca02f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorials/Images/GraphicalFeatures.png using Guid(bf5b5225ca7f13e428f8add0ab5ca02f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '62d9ca70c9430060cb7853c4975f6a5a') in 0.0069076 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f7ff376631d016bb3b4954a0b16bdae5 DependenciesID=0e7fe4bbd29515e2884561c522f71cd4 StaticDependenciesID=95a86d5d6ac75b83a8390e1350f5afcd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Textures/Grass_02_T_A.png
+  importAddress: Guid(ea2e14fa369ba674aaa689e56d90fd60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Textures/Grass_02_T_A.png using Guid(ea2e14fa369ba674aaa689e56d90fd60) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '8d7cada3dcc1980ee76fac9533febe4e') in 0.0085042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=731b7e6b80ba644ac3d40eb8d30d7247 DependenciesID=fb67c670015c35d80aad68193c160d84 StaticDependenciesID=18df6fc518b9384029ef2bef671e870b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/GrassAtlas_T_SSS.png
+  importAddress: Guid(4640689cf3883e44391858d265dddebc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/GrassAtlas_T_SSS.png using Guid(4640689cf3883e44391858d265dddebc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '9008d3fab4c4e8a234168c1883037187') in 0.0087784 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9588e777e2da7af3af0d8d08fba3fd70 DependenciesID=f32ad873e80072d1541cb05720f7a3fb StaticDependenciesID=d073dfcaafd264542c53d77b7fe27d69 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/BambooBark_T_N.png
+  importAddress: Guid(a1d6c875d8dcb464f9f1aa95caafcf52) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/BambooBark_T_N.png using Guid(a1d6c875d8dcb464f9f1aa95caafcf52) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '63047484fbe547b5cca9defd913a621e') in 0.0079976 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8d8e2c74b5956128a6d33d29fe3ba51b DependenciesID=d079764679704d517d77f51da69fdc6a StaticDependenciesID=a30db13a92b907be9889eab875999583 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/FountainAtlas_T_Mask.png
+  importAddress: Guid(3b17d0f9a1c70464098ced7e9939f4e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/FountainAtlas_T_Mask.png using Guid(3b17d0f9a1c70464098ced7e9939f4e6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1dc03925c97a95dbdadcd4f11a30cc3a') in 0.0133102 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b95f367119da71a59e2435e79e91501 DependenciesID=97988c46a0b5b18da43f35c2241c6dbe StaticDependenciesID=565f51b493d21ac90ef8fd0afcaf752b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteFloor_04_T_N.png
+  importAddress: Guid(1f01e837143832a4d8a048258cad48b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteFloor_04_T_N.png using Guid(1f01e837143832a4d8a048258cad48b2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'c552307cc75194a3a036fab95299892e') in 0.015406 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2db7057772a891b385841c4fe72b3504 DependenciesID=4e698954467e4ccadf3c00d1dcfa40ea StaticDependenciesID=45b03def82221bdb3ff45c621bb5ecd4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Scenes/Cockpit/Art/VFX/Textures/Flash_T_A.png
+  importAddress: Guid(5007d0fca4f5f4498bc62d01b4b8b13b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Cockpit/Art/VFX/Textures/Flash_T_A.png using Guid(5007d0fca4f5f4498bc62d01b4b8b13b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'a767fb1935999136c44134907649bc5e') in 0.0073562 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a74fa164274dc3ff6c1699effdc1f750 DependenciesID=7c375114abe863f6e921c2dc7fda0cc2 StaticDependenciesID=bfd73e801caa78297acf5ac0d2fcfd53 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Textures/Gabor/Gabor 12 - 256x256.png
+  importAddress: Guid(04a374f0e7b53e645b660d92c203f4f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Gabor/Gabor 12 - 256x256.png using Guid(04a374f0e7b53e645b660d92c203f4f9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bf2e630261753ed82f5de2ed7453ac3f') in 0.0066301 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eeb0b955cc9e55a16085ea6a22e94c9d DependenciesID=ac28a3fa1dc02e36bf3452dcf2707ae8 StaticDependenciesID=c153fb4da42ac5dbc5d4432e619b24ce 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/Grass_LongAtlas_T_N.png
+  importAddress: Guid(c9f830ee4a9e9c445988455de768c627) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/Grass_LongAtlas_T_N.png using Guid(c9f830ee4a9e9c445988455de768c627) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1cd8040628f977cac165c0355f640f42') in 0.0102434 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e12e42dbd1f62eb32b7b580b3bd67b45 DependenciesID=8ed888bc0d75c5886f56e6b5fabd6563 StaticDependenciesID=07b08d7453f4990dccf83de78fd14f70 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SharedAssets/Textures/Crosshair_T_A.png
+  importAddress: Guid(66a40db008306434fa7f37b2c674376d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SharedAssets/Textures/Crosshair_T_A.png using Guid(66a40db008306434fa7f37b2c674376d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ecce7d5e89cdec28ec01aa945f28606b') in 0.0207163 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c99b79eb32d02e8d0df563c51d2fa5c9 DependenciesID=5abfcd45453eb6017bd8235816ec676f StaticDependenciesID=df7de272f835e8ebe484ece156ab2f7c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Textures/Grainy/Grainy 1 - 256x256.png
+  importAddress: Guid(4bd82db5125d0ec4faffbcdcc3da18f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grainy/Grainy 1 - 256x256.png using Guid(4bd82db5125d0ec4faffbcdcc3da18f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '781d86b8a2085ea00e8970d760a5978f') in 0.0075561 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c99fb6399363138f8473577315062bdf DependenciesID=555f9e40854985e4dd9505b7fd12bffd StaticDependenciesID=4cb5f99d3345498f06dd0edc3f40d104 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Textures/Super Noise/Super Noise 13 - 256x256.png
+  importAddress: Guid(02357240caeffb648bf219a292b6284a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Super Noise/Super Noise 13 - 256x256.png using Guid(02357240caeffb648bf219a292b6284a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b447ab45904949d2695e908e108cbc92') in 0.0062819 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=314c518a68a348f56b8e8ce7c0b91110 DependenciesID=0d051ba7cbaf064c6ae2b02284f5aa6a StaticDependenciesID=82d20613f116e8aba258b0f27a4a395f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scenes/Garden/Art/Terrain/Textures/CherryPetalsDecal_T_A.png
+  importAddress: Guid(eeda96d9e10e66e42bc8f4d7c6659a32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Terrain/Textures/CherryPetalsDecal_T_A.png using Guid(eeda96d9e10e66e42bc8f4d7c6659a32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd8a1bfa385abba37bee15bd5ebea7971') in 0.0094897 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c533fbc7c8930b4a898224e9da0c6b48 DependenciesID=51e851d90f33ba422c6bd1035be93d64 StaticDependenciesID=bdbc4e24143f80a1898d6ba15ee136d1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Scenes/Oasis/Art/Environment/Textures/GlitterNoise_T_Packed.png
+  importAddress: Guid(d3be702532690444bb3b3cde0a238d80) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Environment/Textures/GlitterNoise_T_Packed.png using Guid(d3be702532690444bb3b3cde0a238d80) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5ccb376ca82c19e8ee8d06ea271f15e1') in 0.0094121 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8e2d117dc58cf8c5e558db1d52d3def6 DependenciesID=ba45992b4c25887306d9bdbeb6464eb2 StaticDependenciesID=f1fc09b2e8491fcffd36a362e93eed14 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteFloor_03_T_MAOS.png
+  importAddress: Guid(f48cb2e14845e7d4d83287df9b6b8fa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteFloor_03_T_MAOS.png using Guid(f48cb2e14845e7d4d83287df9b6b8fa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '97ec134e99cf14aac84de29d5834b677') in 0.0074001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=febb34bc92053027f330fbd141976ec6 DependenciesID=2ee6cef5f64f7c03d4f97a3327bb301a StaticDependenciesID=d769fc034dff7d9f7ed13fc35ec7ef75 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 11 - 256x256.png
+  importAddress: Guid(8876967cac8426a479784fd7d125ee9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 11 - 256x256.png using Guid(8876967cac8426a479784fd7d125ee9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '556a8f476f15c08ee2799d6da60cd81a') in 0.0070336 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1200dac5b0ca1151011cacf6016cde49 DependenciesID=8f588de3f5b7a436a551d639c6f434b0 StaticDependenciesID=a34d69a67a89b5f182039be176205c5e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/Concrete_02_T_A.png
+  importAddress: Guid(8f97cd7950044d44aa39587aa7e3fcd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/Concrete_02_T_A.png using Guid(8f97cd7950044d44aa39587aa7e3fcd9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'd828effe0870c658dafa85368760242a') in 0.009241 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37d6cfc04b7594e29ffaa6d89e888211 DependenciesID=bb9f20b4e3fcb26228fba840b2506db6 StaticDependenciesID=cf013fb7caa7e5a14df41b09dd480033 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Scenes/Oasis/Art/Environment/Textures/BigRock_01_T_N.png
+  importAddress: Guid(9e9faba829429024c994200968f151dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Environment/Textures/BigRock_01_T_N.png using Guid(9e9faba829429024c994200968f151dc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '31170b959dbcbe58ee29f7ab2d8f210f') in 0.010981 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f0b7351daf0c20965adfa28a86aa4c24 DependenciesID=4a8039b0a484a4fa10e7454bc0b9b3cf StaticDependenciesID=844e6996556cc55c819c8a7d92e6398d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Textures/Craters/Craters 14 - 256x256.png
+  importAddress: Guid(6c924661581e46f459e2d515e2d9d7bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Craters/Craters 14 - 256x256.png using Guid(6c924661581e46f459e2d515e2d9d7bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7c2cb4e8635b824846c6680a3ba121bc') in 0.0068441 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da24aca006879de81d61d8762035aea7 DependenciesID=dcd828a655e5e0dd21a5971568e6db54 StaticDependenciesID=357d86f8dcf6dad94d284034abe262a4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 8 - 256x256.png
+  importAddress: Guid(1ae646126a5bc6d4d91ed9d56587d183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 8 - 256x256.png using Guid(1ae646126a5bc6d4d91ed9d56587d183) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e8fefefbb8b9f0810cd70a1e3d33af2b') in 0.0072674 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a4b56f4d4a37eccd531dadcf57f7439e DependenciesID=99bd883fdf1396f1c34b6f5aeb5b6fb6 StaticDependenciesID=5d3a1df61544066a3f5d53828ea99ad7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTree_01_T_A.png
+  importAddress: Guid(723ea133befc3674ab3a51c051d0eef5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTree_01_T_A.png using Guid(723ea133befc3674ab3a51c051d0eef5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '0e206daab50fb3f6cc8b9bfcd6a78845') in 0.008075 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd7081526b0b5c107d7b943dd1a32de2 DependenciesID=9da6da60a62be99c0407aac46aa9ea32 StaticDependenciesID=f6f0245eb25724c0fc70891598bc3028 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Textures/Gabor/Gabor 3 - 256x256.png
+  importAddress: Guid(38b64973db11b5345bdad275a2dd49d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Gabor/Gabor 3 - 256x256.png using Guid(38b64973db11b5345bdad275a2dd49d2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bccac85cc190fd450fcdee1873a848c4') in 0.009184 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc19ae4c1cd9d86105ebce13cedbacdd DependenciesID=6194bb3f6196ad758593057ced8d7dc7 StaticDependenciesID=00ab4d763890af7b6f18cd6b743e43b1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTreeBark_T_N.png
+  importAddress: Guid(06b5e4a9e7a948641b4da324d2ef8272) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTreeBark_T_N.png using Guid(06b5e4a9e7a948641b4da324d2ef8272) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2450cbc63630dfcfd3cc0593382c83fe') in 0.0093289 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=41eac7c0872e7447dc3d0d7bd4b12b19 DependenciesID=7e593ecccc521e305d1c2bfce3a88feb StaticDependenciesID=1a344aa3d0c8d711693365adf395b4f4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Textures/Super Noise/Super Noise 9 - 256x256.png
+  importAddress: Guid(c61564cfa656dc04ba7224e6a7c192ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Super Noise/Super Noise 9 - 256x256.png using Guid(c61564cfa656dc04ba7224e6a7c192ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b92cfd2a64d7a9eba5258df35ea592d0') in 0.0070399 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e5b3428128980eb49f307f3b382b0b1 DependenciesID=805e873b773aaca2adbd95283059494d StaticDependenciesID=777b7f63bebdee7d404b4b1801678497 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Textures/Cracks/Cracks 1 - 256x256.png
+  importAddress: Guid(01c4f31c9e2220740845959addbc52ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Cracks/Cracks 1 - 256x256.png using Guid(01c4f31c9e2220740845959addbc52ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '04f31e263c49ba39ad8d5622f9d83b8a') in 0.0067069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2deed3f49a71d3ad995a00b64a97aa62 DependenciesID=422a239614c84ee4860e00e097382acc StaticDependenciesID=ba7bad4da02afeb179ac719b159a5057 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/GrassAtlas_T_Mask.png
+  importAddress: Guid(f0f9b9965c24e77418c3d15cdc909782) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/GrassAtlas_T_Mask.png using Guid(f0f9b9965c24e77418c3d15cdc909782) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '3f204c0f16908d80e3b3aee40055f386') in 0.009765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d881f44a225102104d049de9b651f62 DependenciesID=684336bed7b9f5c227a2c89fa28b8ae2 StaticDependenciesID=1976ac27735a9ab3c5541011009e0f1d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Textures/Firepit_01_T_N.png
+  importAddress: Guid(87388782be211fe48a7a8bc23c1e0a91) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Textures/Firepit_01_T_N.png using Guid(87388782be211fe48a7a8bc23c1e0a91) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '99e3a52f6210941995fe53a2589d2a65') in 0.0109031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8256e67ebe07889776ba6d10ab30b812 DependenciesID=e7b5994755472693e929736cba571eaf StaticDependenciesID=92c914098f53d687141e4b1900a4e485 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Textures/Craters/Craters 1 - 256x256.png
+  importAddress: Guid(673ba162d72e5e9419139ade4531d362) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Craters/Craters 1 - 256x256.png using Guid(673ba162d72e5e9419139ade4531d362) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'ac0baf41ea6ae4b53b507c41708c4f9d') in 0.0085827 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a16e3dc355c05b7d96f7b66ba721dd3f DependenciesID=5e5ee3d25b375bd7b46af5503d8b3ee2 StaticDependenciesID=60218ae9caa9e053a5dd73f0aeba3888 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTreeBarkRough_T_N.png
+  importAddress: Guid(4e11e4ad9ef720042941501e6258b769) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTreeBarkRough_T_N.png using Guid(4e11e4ad9ef720042941501e6258b769) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '623cb88d4e899dc521f6827904224a56') in 0.0100968 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7ec82c48e7cedbd52161300363aab9c DependenciesID=d58c90169746cf857c3b7abc45caf491 StaticDependenciesID=3e00223072977861305506cd8f0d62be 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Tutorials/Images/BeforeYouStart2.png
+  importAddress: Guid(bebac44e016b79b44ae1fc8e75611597) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Tutorials/Images/BeforeYouStart2.png using Guid(bebac44e016b79b44ae1fc8e75611597) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b5de3f386dce8f635d1bd508b0bf516b') in 0.0080258 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3b915b455e3c24e67958f721eac5807 DependenciesID=7c5e1669381d4d4ba86ed84c2311dd02 StaticDependenciesID=e6fb2cd1f55b396620ce9357b7b5ff27 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTreeBarkRough_T_M.png
+  importAddress: Guid(07d5ca28f1d80a341ac1e22137b1b64a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTreeBarkRough_T_M.png using Guid(07d5ca28f1d80a341ac1e22137b1b64a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'b8a0ab0ff1395ed63e731ef39b4b4168') in 0.0085074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f8808b51c26f7c23f219957b2270030 DependenciesID=3b74e50175d5733241ea67c85b5bb02e StaticDependenciesID=ac481cb49e9330e1d592df67576a7299 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Textures/Carpets_Big_02_T_N.png
+  importAddress: Guid(65ea9bb8c36a8574bb4a2cd3c1c41dc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Textures/Carpets_Big_02_T_N.png using Guid(65ea9bb8c36a8574bb4a2cd3c1c41dc1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'f3de40a512641c34f762586a8b196bb4') in 0.0092224 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5075d81a5f32533390419f0ff7e7b3f2 DependenciesID=50f0eed90e5e33c08a563facde1381b0 StaticDependenciesID=d11095b0ae201d10dc1e964562c3267f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Textures/Firepit_01_T_A.png
+  importAddress: Guid(7b92db304f6fc184b9be799a581b81ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Textures/Firepit_01_T_A.png using Guid(7b92db304f6fc184b9be799a581b81ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '30e2f87c9c8747de53a98f3a043155fe') in 0.0092243 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87811da8f411ee5511ccfe120810b866 DependenciesID=46ea32c1bc5bf6dd5573ca5f894981eb StaticDependenciesID=956cacbb699c024a6eb380cb1bfe3fe8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Textures/Voronoi/Voronoi 5 - 256x256.png
+  importAddress: Guid(a6a8be323b67f08498a1dd50bf4c4d45) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Voronoi/Voronoi 5 - 256x256.png using Guid(a6a8be323b67f08498a1dd50bf4c4d45) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '1494db9236ae14127a7a074f4de2b0ed') in 0.0073658 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cd1747abd9860b9fc2b7847ef6fd919b DependenciesID=72e9e5f0f59e5028d24d9414b3753751 StaticDependenciesID=e0dfbd6399aaebef6e6b4af8d43414a0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Scenes/Garden/Art/Props/Textures/Cushions_01_T_A.png
+  importAddress: Guid(fd7b2f263cb865d4aa3d0bc23d7f6ae5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Props/Textures/Cushions_01_T_A.png using Guid(fd7b2f263cb865d4aa3d0bc23d7f6ae5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '54805524c95a54e2a5821d4de830dd7a') in 0.0067639 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e69e65d3ff645cba9344270d28198b7b DependenciesID=f51a2d0248c70b70edce1061c23d3e22 StaticDependenciesID=000d2836696ceb8d4077f8f5ec6459b8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteWall_01_T_A.png
+  importAddress: Guid(66dbf2d95580fc742b346d883186a94e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/ConcreteWall_01_T_A.png using Guid(66dbf2d95580fc742b346d883186a94e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '951cf7d054e769baf24919356760e79f') in 0.0072584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f989cc4cb179215eac1ac7055c100c9a DependenciesID=f1a64bd6a7ab97c354ee56bf9e036afc StaticDependenciesID=9d8b4ad994a9e7628d4ae752179f0341 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Scenes/Terminal/Art/Architechture/Textures/Concrete_01_T_N.png
+  importAddress: Guid(5e07fb45ca939bc4fb93ce606b84be77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Terminal/Art/Architechture/Textures/Concrete_01_T_N.png using Guid(5e07fb45ca939bc4fb93ce606b84be77) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '16b6e1e2ef9944ff5bdf42b02dbeba75') in 0.008946 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=98d9605a0672196d18597b42be4bc05b DependenciesID=e6b8400821c2317af1808a37e7c4368c StaticDependenciesID=4f2df5cfae47a9cc25a2c990b449f2f7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Scenes/Oasis/Art/Props/Textures/Cushions_01_T_A.png
+  importAddress: Guid(5ef716a223404154c94da6283a980437) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Props/Textures/Cushions_01_T_A.png using Guid(5ef716a223404154c94da6283a980437) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '2aa66d14260b5b9ace03c2c34cc25bb3') in 0.0119313 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04bd92475e821c9b8466f7358688fb7f DependenciesID=89a294ac296c4ce08bfd2623ac4fb3c3 StaticDependenciesID=f27ba20b8f8427db4c9bcb68802cb6b2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Textures/Gabor/Gabor 6 - 256x256.png
+  importAddress: Guid(c0116ecbfa3a82940bd4e070e42f29b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Gabor/Gabor 6 - 256x256.png using Guid(c0116ecbfa3a82940bd4e070e42f29b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '5c8070b304a68a3f8d2495fd55dcf980') in 0.0092801 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=881dec3bf5b6ab9ba2468216a0aeae17 DependenciesID=56abf555971fd5463d4247e7041b2039 StaticDependenciesID=1c666f87a0be2238cd3301fc40b857f4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Scenes/Oasis/Art/Vegetation/Textures/Grass_LongAtlas_T_A.png
+  importAddress: Guid(6234215705f59fe4b9b56995ee029ceb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Oasis/Art/Vegetation/Textures/Grass_LongAtlas_T_A.png using Guid(6234215705f59fe4b9b56995ee029ceb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'bd7fb8fa65a2ffa0634957f9c87212df') in 0.0128635 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d3f5eecc6b72b149c88b42aea53eb46 DependenciesID=4f21eacad44436422b877de8cf209258 StaticDependenciesID=142e47b1d10cec3bae1aea47c5ac71ba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTree_01_T_Mask.png
+  importAddress: Guid(37edd4ab13f89c04d851333edbe084e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/CherryTree_01_T_Mask.png using Guid(37edd4ab13f89c04d851333edbe084e4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '7003dadd095428c476ae642102662737') in 0.0080026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c79271fce3ffabe57318e20e2034ca8 DependenciesID=ee07f0667c4be2bdf8fde00c8705c82b StaticDependenciesID=961f3d260b527c4fccf47d7319c41c6d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Textures/Grainy/Grainy 9 - 256x256.png
+  importAddress: Guid(8d71f7dd373840d4e8a7537c7148037a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Grainy/Grainy 9 - 256x256.png using Guid(8d71f7dd373840d4e8a7537c7148037a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: '142f2d0ea79db0bf0b48b6bf6145a38b') in 0.0069177 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f30d2e6ef2bd0893838feb6022212937 DependenciesID=ed1ac082d27095c8122da3ad97eac709 StaticDependenciesID=d895f18027bcd8ef9d5f7f6546520bf8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/Scenes/Garden/Art/Vegetation/Textures/BambooBark_T_Mask.png
+  importAddress: Guid(c1e6e71fdb070a44ea463c2595a85ba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Garden/Art/Vegetation/Textures/BambooBark_T_Mask.png using Guid(c1e6e71fdb070a44ea463c2595a85ba0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'e689c5631d8db4a4dce1fde8903c7e05') in 0.0059225 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28353dbba496a9498f39b269b8c81091 DependenciesID=f350e9dfc42c565a0ae64835b575ea2c StaticDependenciesID=d0b788514988a71f43380e25381f17e4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
